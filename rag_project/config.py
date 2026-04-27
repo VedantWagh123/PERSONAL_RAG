@@ -1,14 +1,19 @@
-import os
 from dotenv import load_dotenv
+import os
 
-# Load environment variables
 load_dotenv()
+
+API_KEY = os.getenv("GOOGLE_API_KEY")
+print("API KEY LOADED:", API_KEY[:5] if API_KEY else "NOT FOUND")
+
+if not API_KEY:
+    raise ValueError("GOOGLE_API_KEY missing. Check .env file")
 
 class Config:
     """Central configuration for the RAG project."""
     
     # API Keys
-    GEMINI_API_KEY = os.getenv("GOOGLE_API_KEY")
+    GEMINI_API_KEY = API_KEY
     
     # Settings
     TOP_K = 3
