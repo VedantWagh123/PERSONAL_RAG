@@ -1,0 +1,81 @@
+### Operating System (OS)
+
+An Operating System is system software that manages hardware and software resources.
+
+#### Functions:
+- Process management
+- Memory management
+- File system handling
+- Device management
+
+#### Process vs Thread:
+- Process: independent program
+- Thread: lightweight unit inside process
+
+#### Scheduling:
+- FCFS (First Come First Serve)
+- SJF (Shortest Job First)
+- Round Robin
+
+#### Deadlock:
+Occurs when processes wait indefinitely.
+Conditions:
+- Mutual exclusion
+- Hold and wait
+- No preemption
+- Circular wait
+
+---
+
+### Database Management System (DBMS)
+
+DBMS is software used to store and manage data efficiently.
+
+#### Key Concepts:
+- Table: collection of rows and columns
+- Primary Key: unique identifier
+- Foreign Key: link between tables
+
+#### Normalization:
+- Removes redundancy
+- 1NF, 2NF, 3NF
+
+#### Transactions:
+- ACID properties:
+  - Atomicity
+  - Consistency
+  - Isolation
+  - Durability
+
+#### SQL:
+- SELECT → retrieve data
+- INSERT → add data
+- UPDATE → modify data
+- DELETE → remove data
+
+---
+
+### Computer Networks
+
+A computer network connects multiple systems to share data.
+
+#### Types:
+- LAN (Local Area Network)
+- WAN (Wide Area Network)
+
+#### OSI Model (7 Layers):
+1. Physical
+2. Data Link
+3. Network
+4. Transport
+5. Session
+6. Presentation
+7. Application
+
+#### TCP vs UDP:
+- TCP: reliable, connection-based
+- UDP: fast, connectionless
+
+#### IP Address:
+- Unique identifier for devices
+- Example: 192.168.1.1
